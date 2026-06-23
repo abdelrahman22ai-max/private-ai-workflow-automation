@@ -1,0 +1,36 @@
+=====================================
+         COMMERCIAL INVOICE
+=====================================
+
+Vendor: Bright Office Supplies
+Invoice Number: INV-2048
+Date: 14 June 2026
+Due Date: 28 June 2026
+
+-------------------------------------
+BILL TO:
+Private AI Solutions Ltd
+123 Tech Park, London, UK
+
+-------------------------------------
+ITEMS:
+-------------------------------------
+1. Office Desk Chairs (x5)       £150.00
+2. Monitor Stands (x10)          £100.00
+3. Printer Paper (x20 reams)     £100.00
+
+-------------------------------------
+Subtotal:                        £350.00
+Tax (VAT 20%):                    £70.00
+-------------------------------------
+Total Amount Due:                £420.00
+=====================================
+
+Payment Method: Bank Transfer
+Bank: Barclays UK
+Account: 12-34-56 / 87654321
+
+Status: Pending Payment
+
+Thank you for your business!
+=====================================

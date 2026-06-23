@@ -1,0 +1,42 @@
+[
+  {
+    "sender": "james.carter@techsolutions.com",
+    "subject": "Interested in your enterprise software package",
+    "body": "Hello, I am interested in getting a quote for your enterprise software package. We are a mid-size company with 150 employees and would love to learn more about your pricing and service options. Could you please send us more details?"
+  },
+  {
+    "sender": "sarah.lee@clientco.com",
+    "subject": "Need help with my account login",
+    "body": "Hi support team, I am having a serious issue with my account. I cannot log in and I have tried resetting my password multiple times. This is causing a problem with my daily work. Please help me resolve this as soon as possible."
+  },
+  {
+    "sender": "angry.customer@gmail.com",
+    "subject": "Terrible experience - I am not satisfied at all",
+    "body": "I am writing to file a formal complaint about the bad service I received last week. Your team was unhelpful and rude. I am completely not satisfied with how my case was handled. This is unacceptable and I expect a proper response."
+  },
+  {
+    "sender": "billing@vendorco.com",
+    "subject": "Invoice INV-2048 attached for your review",
+    "body": "Dear accounts team, please find attached invoice INV-2048 for services rendered in June 2026. The total payment due is £420.00. Kindly process the payment within 14 days. Please confirm receipt of this invoice."
+  },
+  {
+    "sender": "noreply@prizezone.net",
+    "subject": "You are a winner! Claim your free money now",
+    "body": "Congratulations! You have been selected as our lucky winner. Claim your free money prize worth $10,000 immediately. This is a limited time promotion offer. Click now to claim your reward before it expires!"
+  },
+  {
+    "sender": "cto@bigcorp.com",
+    "subject": "URGENT: Server outage affecting production",
+    "body": "This is urgent. Our production server is down and we need immediate assistance. Our entire operations are affected. Please respond ASAP and escalate this immediately. We cannot wait - this needs to be fixed right now."
+  },
+  {
+    "sender": "info@partnerorg.com",
+    "subject": "General inquiry about your services",
+    "body": "Hello, I came across your company online and wanted to learn more about what you offer. Could you please send me some general information about your services and how you work with businesses? Thank you in advance."
+  },
+  {
+    "sender": "ahmed.hassan@arabicbiz.ae",
+    "subject": "استفسار عن الخدمات والأسعار",
+    "body": "مرحباً، أنا مهتم بالحصول على عرض سعر لخدماتكم. نحن شركة متوسطة الحجم ونبحث عن حلول برمجية متكاملة. هل يمكنكم إرسال تفاصيل الأسعار والخدمات المتاحة؟ شكراً جزيلاً."
+  }
+]

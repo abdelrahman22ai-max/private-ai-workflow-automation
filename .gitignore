@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# SQLite database (contains processed data — do not commit)
+private_ai.db
+
+# Environment / secrets
+.env
+*.env
+
+# Exports (generated at runtime)
+data/exports/*.csv
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+# Local/runtime files
+*.db
+*.sqlite
+*.sqlite3
+__MACOSX/
